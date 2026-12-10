@@ -4,7 +4,7 @@ Go + Gin API for Fieldkit, the field verification demo from the DevFest Akure 20
 
 Frontend: [fieldkit-frontend](https://github.com/spiderocious/fieldkit-frontend). Sibling demo: [wallet-backend](https://github.com/spiderocious/wallet-backend).
 
-Live: `https://fieldkit-api-production.up.railway.app` (health at `/health`).
+Live: `https://devfest-fieldkit-api.brimble.app` (health at `/health`).
 
 ## What it does
 
